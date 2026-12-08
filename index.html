@@ -29,6 +29,77 @@ html::-webkit-scrollbar-thumb:hover{background:var(--olive-dark)}body{margin:0;b
 .final{background:var(--olive-dark);color:white;padding:110px 0;text-align:center}.final .eyebrow{color:#c6c8ae}.final h2{font:500 clamp(48px,7vw,92px)/.98 'Manrope';letter-spacing:-.085em;max-width:900px;margin:25px auto}.final p{color:#d2d3c8;font-size:15px;line-height:1.8;max-width:500px;margin:25px auto 34px}.final .btn{background:var(--paper);color:var(--ink)}.final .btn:hover{background:white}
 .request{padding:105px 0;background:#e5dfd4;text-align:center}.request-wrap{max-width:720px}.request h2{font:500 clamp(48px,7vw,82px)/1 'Manrope';letter-spacing:-.08em;margin:20px 0}.request-intro{font-size:15px;line-height:1.8;color:var(--muted);max-width:560px;margin:0 auto 35px}.request-form{display:grid;gap:16px;text-align:left}.request-form label{display:grid;gap:8px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--olive-dark);font-weight:700}.request-form input,.request-form textarea{width:100%;border:1px solid rgba(37,37,31,.2);border-radius:18px;background:rgba(251,250,247,.72);padding:17px 19px;font:400 14px 'DM Sans';color:var(--ink);outline:none;resize:vertical;text-transform:none;letter-spacing:0}.request-form input:focus,.request-form textarea:focus{border-color:var(--olive)}.request-form .btn{border:0;cursor:pointer;width:100%;margin-top:6px}.form-note{text-align:center;font-size:11px;line-height:1.6;color:var(--muted)}footer{padding:30px 0;background:#303427;color:#c9cabe}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:11px;letter-spacing:.08em;text-align:center}.footer-brand{font:800 13px 'Manrope';letter-spacing:.13em;color:white}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
+
+/* Updated visual direction */
+.topbar{position:relative;z-index:20;gap:24px}
+.site-nav{display:flex;align-items:center;justify-content:center;gap:clamp(14px,2vw,30px);margin-left:auto}
+.site-nav a{font-size:11px;color:var(--muted);transition:color .25s;white-space:nowrap}
+.site-nav a:hover{color:var(--olive-dark)}
+.menu-toggle{display:none;border:1px solid var(--line);border-radius:999px;background:transparent;padding:10px 16px;font-size:10px;letter-spacing:.12em;font-weight:700;color:var(--ink)}
+.hero{position:relative;isolation:isolate;color:#f8f6f0;padding-top:68px;padding-bottom:72px}
+.hero:before{content:"";position:absolute;inset:0 calc((min(1240px,100vw - 64px) - 100vw)/2);z-index:-2;background:linear-gradient(115deg,rgba(35,39,29,.97),rgba(50,54,41,.91)),url('https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=2000&q=85') center/cover no-repeat}
+.hero:after{content:"";position:absolute;inset:0 calc((min(1240px,100vw - 64px) - 100vw)/2);z-index:-1;background:radial-gradient(ellipse at 18% 45%,rgba(160,153,119,.18),transparent 48%)}
+.hero .eyebrow{color:#d0cdb8}.hero h1{color:#fbfaf7}.hero h1 span{color:#c6c8ae}.hero-desc{color:#e0ded4}.hero-index{border-color:rgba(255,255,255,.2)}.index-item{color:#c5c5b9}.index-item strong{color:#fbfaf7}
+.hero-photo{box-shadow:0 28px 80px rgba(0,0,0,.24)}.hero-photo img{filter:brightness(.62) saturate(.68)}.photo-label{background:rgba(35,39,29,.78);color:#fff}
+.hero-line{white-space:nowrap;font-size:.82em;letter-spacing:-.09em}
+/* Section 02: editorial feature cards */
+#about-practice{position:relative;overflow:hidden}
+#about-practice:before{content:"";position:absolute;right:-170px;top:80px;width:420px;height:420px;border:1px solid rgba(115,119,91,.18);border-radius:50%;pointer-events:none}
+#about-practice .section-head{position:relative}
+#about-practice .section-head>div{max-width:850px}
+#about-practice .section-head h2{max-width:850px}
+#about-practice .cards{gap:20px;position:relative}
+#about-practice .card{position:relative;overflow:hidden;text-align:left;background:rgba(255,255,255,.28);border:1px solid rgba(37,37,31,.1);border-radius:4px;padding:14px 14px 28px;transition:transform .55s cubic-bezier(.2,.7,.2,1),box-shadow .55s,background .4s}
+#about-practice .card:hover{transform:translateY(-9px);background:rgba(255,255,255,.62);box-shadow:0 22px 55px rgba(52,54,39,.1)}
+#about-practice .card-photo{height:220px;margin:0 0 22px;overflow:hidden}
+#about-practice .card-photo img{transition:transform 1.1s cubic-bezier(.2,.7,.2,1),filter .7s;filter:saturate(.72)}
+#about-practice .card:hover .card-photo img{transform:scale(1.07);filter:saturate(1)}
+#about-practice .card-num{display:inline-block;font-size:10px;letter-spacing:.16em;padding:8px 11px;border:1px solid rgba(115,119,91,.28);border-radius:999px}
+#about-practice .card h3{margin:18px 0 10px;font-size:25px}
+#about-practice .card p{margin:0;max-width:330px}
+/* Keep section 03 editorial two-column format */
+.practice-copy{text-align:left}.practice-copy h2,.practice-copy>p{text-align:left;margin-left:0;margin-right:0}.practice-copy .eyebrow{text-align:left}
+/* FAQ refined accordion */
+.faq-list{max-width:900px;border-top:0;text-align:left}
+.faq-list details{background:rgba(255,255,255,.38);border:1px solid rgba(37,37,31,.1);border-radius:18px;margin:0 0 12px;padding:0 24px;overflow:hidden;transition:background .3s,border-color .3s,box-shadow .3s}
+.faq-list details[open]{background:#fbfaf7;border-color:rgba(115,119,91,.35);box-shadow:0 14px 35px rgba(52,54,39,.07)}
+.faq-list summary{justify-content:space-between;text-align:left;align-items:center;min-height:76px;gap:20px;font-size:15px}
+.faq-list summary:after{content:'＋';flex:0 0 30px;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:#e8e5dc;font-size:16px;transition:transform .35s,background .35s,color .35s}
+.faq-list details[open] summary:after{content:'−';transform:rotate(180deg);background:var(--olive-dark);color:#fff}
+.faq-list details p{max-width:none;text-align:left;margin:0;padding:0 42px 23px 0;animation:faqIn .4s ease both}
+@keyframes faqIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+/* More movement across the page */
+.reveal{transform:translateY(34px) scale(.985);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{transform:translateY(0) scale(1)}
+.hero-photo img,.practice-photo img,.about-photo img,.image-band>img{will-change:transform}
+.card,.btn,.top-cta,.site-nav a,.step{will-change:transform}
+.image-band>img{animation:slowDrift 24s ease-in-out infinite alternate}
+@keyframes slowDrift{from{transform:scale(1)}to{transform:scale(1.09)}}
+.step{transition:transform .35s,padding-left .35s}.step:hover{transform:translateX(5px)}
+.request-form input,.request-form textarea{transition:box-shadow .3s,border-color .3s,background .3s}
+.request-form input:focus,.request-form textarea:focus{box-shadow:0 0 0 4px rgba(115,119,91,.12);background:#fff}
+@media(max-width:900px){.topbar{gap:12px}.site-nav{gap:12px}.site-nav a{font-size:10px}.top-cta{padding:10px 13px;font-size:10px}}
+@media(max-width:800px){
+ .hero{padding-top:48px;padding-bottom:55px}.hero:before,.hero:after{inset:0 -19px}
+ .topbar{display:flex;flex-wrap:wrap;justify-content:space-between;height:auto;min-height:70px;padding:13px 0}
+ .menu-toggle{display:block;margin-left:auto}
+ .site-nav{display:none;order:4;width:100%;margin:8px 0 0;padding:16px 4px 5px;border-top:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}
+ .site-nav.open{display:flex;animation:navIn .3s ease both}
+ .site-nav a{padding:13px 5px;font-size:12px;border-bottom:1px solid var(--line)}
+ .top-cta{font-size:9px;padding:10px 13px}
+ .hero-line{font-size:.76em;letter-spacing:-.09em}
+ #about-practice .cards{gap:14px}
+ #about-practice .card{display:grid;grid-template-columns:112px 1fr;column-gap:16px;align-items:center;padding:12px;text-align:left;min-height:142px}
+ #about-practice .card-photo{grid-row:1 / span 3;height:116px;margin:0}
+ #about-practice .card-num{justify-self:start;font-size:9px;padding:6px 9px}
+ #about-practice .card h3{font-size:20px;margin:8px 0 4px}
+ #about-practice .card p{font-size:12px;line-height:1.55;margin:0}
+ .practice-copy{text-align:left}.practice-copy h2,.practice-copy>p{text-align:left}
+ .faq{padding:75px 0}.faq-grid{gap:24px}.faq-list{width:100%}.faq-list details{padding:0 17px;border-radius:15px;margin-bottom:10px}.faq-list summary{min-height:68px;font-size:13px;line-height:1.45;gap:12px}.faq-list summary:after{flex-basis:27px;width:27px;height:27px}.faq-list details p{font-size:12px;line-height:1.7;padding:0 34px 18px 0}
+}
+@keyframes navIn{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:420px){.hero-line{font-size:.7em}.top-cta{order:3;width:100%;text-align:center;margin-top:8px}.menu-toggle{margin-left:auto}.hero h1{font-size:50px}#about-practice .card{grid-template-columns:94px 1fr;min-height:132px}#about-practice .card-photo{height:104px}.faq-list summary{font-size:12px}}
+
 @media(max-width:800px){.wrap{width:min(100% - 38px,600px)}.topbar{height:70px}.top-note{display:none}.hero{padding:35px 0 60px}.hero-grid{grid-template-columns:1fr;gap:32px}.hero-copy{padding:20px 0 0}.hero h1{font-size:clamp(54px,14vw,82px);margin:20px 0}.hero-desc{font-size:14px}.hero-photo{height:470px}.hero-index{margin-top:35px;gap:18px;justify-content:space-between}.index-item strong{font-size:17px}.intro,.section,.faq{padding:75px 0}.intro-grid,.faq-grid{grid-template-columns:1fr;gap:30px}.intro h2{font-size:45px}.section-head{display:flex;flex-direction:column;align-items:center;margin-bottom:34px;text-align:center}.section h2{font-size:48px}.section-sub{margin-top:20px}.cards{grid-template-columns:1fr;gap:0}.card{min-height:0;padding:22px 0}.card h3{margin:18px 0 8px}.image-band{height:440px}.practice{padding:75px 0}.practice-grid{grid-template-columns:1fr;gap:35px}.practice-photo{height:430px;order:2}.practice-copy h2{font-size:49px}.quote{padding:80px 0}.about{padding:75px 0}.about-grid{grid-template-columns:1fr;gap:32px;text-align:center}.about-photo{height:420px;order:2}.about-copy h2{font-size:52px}.final{padding:80px 0}.request{padding:75px 0}.final h2{font-size:55px}.footer-row{flex-direction:column;align-items:center;gap:12px}}
 @media(max-width:420px){.wrap{width:calc(100% - 30px)}.hero h1{font-size:52px}.hero-photo{height:390px}.hero-index{gap:10px}.index-item{font-size:9px}.index-item strong{font-size:15px}.btn{width:100%;padding:17px 18px}.actions{gap:16px}.image-band{height:380px}.practice-photo{height:350px}.about-photo{height:350px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
@@ -37,7 +108,10 @@ html::-webkit-scrollbar-thumb:hover{background:var(--olive-dark)}body{margin:0;b
 <body>
 <header class="wrap topbar">
   <a class="brand" href="#top">МИР ПРАКТИК<small>ПРОСТРАНСТВО АННЫ</small></a>
-  <div class="top-note">ПАУЗА. ВНИМАНИЕ. ВОЗВРАЩЕНИЕ К СЕБЕ.</div>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="siteNav">МЕНЮ</button>
+  <nav class="site-nav" id="siteNav" aria-label="Главное меню">
+    <a href="#about-practice">О практике</a><a href="#how">Как это работает</a><a href="#space">О пространстве</a><a href="#faq">Вопросы</a>
+  </nav>
   <a class="top-cta" href="https://t.me/MirPraktikBot">ПОЛУЧИТЬ ПРАКТИКУ</a>
 </header>
 
@@ -46,7 +120,7 @@ html::-webkit-scrollbar-thumb:hover{background:var(--olive-dark)}body{margin:0;b
  <div class="hero-grid">
   <div class="hero-copy reveal">
    <div class="eyebrow">НЕБОЛЬШОЙ ПОДАРОК ДЛЯ ТЕБЯ</div>
-   <h1>Вернись<br>к себе.<br><span>Без спешки.</span></h1>
+   <h1><span class="hero-line">Вернись к себе</span><br><span>Без спешки.</span></h1>
    <p class="hero-desc">Среди ежедневных дел так легко потерять контакт с собой. Иногда достаточно остановиться, сделать вдох и уделить несколько минут тому, что происходит внутри</p>
    <div class="actions"><a class="btn" href="https://t.me/MirPraktikBot">Получить бесплатную практику</a></div>
    <div class="hero-index">
@@ -59,13 +133,13 @@ html::-webkit-scrollbar-thumb:hover{background:var(--olive-dark)}body{margin:0;b
 
 <section class="intro">
  <div class="wrap intro-grid">
-  <div class="eyebrow reveal">01 / ПРОСТРАНСТВО ДЛЯ СЕБЯ</div>
+  <div class="eyebrow reveal">ПРОСТРАНСТВО ДЛЯ СЕБЯ</div>
   <div class="reveal"><h2>Тебе не нужно все успевать. Иногда важно просто быть.</h2><p>Мы часто живем на высокой скорости: решаем задачи, заботимся о других, строим планы. И откладываем встречу с собой на потом. Эта практика — небольшое приглашение сделать паузу и направить внимание внутрь</p><div class="intro-mark">МЕНЬШЕ ШУМА. БОЛЬШЕ ПРИСУТСТВИЯ.</div></div>
  </div>
 </section>
 
 <section class="section wrap" id="about-practice">
- <div class="section-head reveal"><div><div class="eyebrow">02 / ЗАЧЕМ ЭТО НУЖНО</div><h2>Несколько минут,<br>которые принадлежат тебе</h2></div><p class="section-sub">Не нужно специальной подготовки или идеальных условий. Только немного свободного времени и желание побыть внимательнее к себе</p></div>
+ <div class="section-head reveal"><div><div class="eyebrow">ЗАЧЕМ ЭТО НУЖНО</div><h2>Несколько минут,<br>которые принадлежат тебе</h2></div><p class="section-sub">Не нужно специальной подготовки или идеальных условий. Только немного свободного времени и желание побыть внимательнее к себе</p></div>
  <div class="cards">
   <article class="card reveal"><div class="card-photo"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=700&q=85" alt="Мягкий утренний свет"></div><div class="card-num">01 — ПАУЗА</div><h3>Замедлиться</h3><p>На время выйти из привычного потока дел и позволить себе не торопиться</p></article>
   <article class="card reveal"><div class="card-photo"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=700&q=85" alt="Тихий природный пейзаж"></div><div class="card-num">02 — ВНИМАНИЕ</div><h3>Услышать себя</h3><p>Переключить внимание с внешнего на внутреннее и заметить собственные ощущения</p></article>
@@ -78,11 +152,11 @@ html::-webkit-scrollbar-thumb:hover{background:var(--olive-dark)}body{margin:0;b
  <div class="image-band-content"><div class="reveal"><div class="eyebrow">НЕ БУДЬ ГДЕ-ТО. БУДЬ ЗДЕСЬ.</div><h2>Позволь себе пространство, в котором можно выдохнуть</h2></div></div>
 </section>
 
-<section class="practice section">
+<section class="practice section" id="how">
  <div class="wrap practice-grid">
   <div class="practice-photo reveal"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1200&q=88" alt="Спокойная атмосфера для практики и отдыха"></div>
   <div class="practice-copy reveal">
-   <div class="eyebrow">03 / КАК ВСЕ ПРОЙДЕТ</div>
+   <div class="eyebrow">КАК ВСЕ ПРОЙДЕТ</div>
    <h2>Твой маленький ритуал заботы о себе</h2>
    <p>Получить практику просто. Не нужно искать подходящий момент или готовиться заранее. Выбери спокойное время, устройся поудобнее и следуй аудио в своем темпе</p>
    <div class="steps">
@@ -100,10 +174,10 @@ html::-webkit-scrollbar-thumb:hover{background:var(--olive-dark)}body{margin:0;b
  <div class="byline">МИР ПРАКТИК · АННА</div>
 </section>
 
-<section class="about">
+<section class="about" id="space">
  <div class="wrap about-grid">
   <div class="about-copy reveal">
-   <div class="eyebrow">04 / О ПРОСТРАНСТВЕ</div>
+   <div class="eyebrow">О ПРОСТРАНСТВЕ</div>
    <h2>Практики, которые возвращают внимание к себе</h2>
    <p>«Мир практик» — пространство Анны, созданное для тех, кому хочется замедлиться, лучше чувствовать себя и находить время для внутренней тишины</p>
    <p>Здесь собраны аудиопрактики и небольшие упражнения, к которым можно возвращаться в удобное время. Каждая из них — возможность сделать паузу и уделить внимание своему состоянию</p>
@@ -113,9 +187,9 @@ html::-webkit-scrollbar-thumb:hover{background:var(--olive-dark)}body{margin:0;b
  </div>
 </section>
 
-<section class="faq wrap">
+<section class="faq wrap" id="faq">
  <div class="faq-grid">
-  <div class="reveal"><div class="eyebrow">05 / ЧАСТЫЕ ВОПРОСЫ</div><h2>Перед тем как начать</h2><p class="section-sub">Если остались сомнения, здесь собрали несколько простых ответов</p></div>
+  <div class="reveal"><div class="eyebrow">ЧАСТЫЕ ВОПРОСЫ</div><h2>Перед тем как начать</h2><p class="section-sub">Если остались сомнения, здесь собрали несколько простых ответов</p></div>
   <div class="faq-list reveal">
    <details><summary>Практика действительно бесплатная?</summary><p>Да, эта практика предоставляется бесплатно. Перейди в Telegram-бот, чтобы получить доступ</p></details>
    <details><summary>Нужен ли опыт?</summary><p>Нет. Специальная подготовка не требуется. Просто следуй аудио и выбирай комфортный для себя темп</p></details>
@@ -153,6 +227,12 @@ html::-webkit-scrollbar-thumb:hover{background:var(--olive-dark)}body{margin:0;b
 <script>
 const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}})},{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const menuToggle=document.querySelector('.menu-toggle');
+const siteNav=document.querySelector('.site-nav');
+menuToggle.addEventListener('click',()=>{const opened=siteNav.classList.toggle('open');menuToggle.setAttribute('aria-expanded',String(opened));});
+siteNav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{siteNav.classList.remove('open');menuToggle.setAttribute('aria-expanded','false');}));
+document.querySelectorAll('.faq-list details').forEach(item=>item.addEventListener('toggle',()=>{if(item.open){document.querySelectorAll('.faq-list details').forEach(other=>{if(other!==item)other.open=false;});}}));
+
 document.getElementById('requestForm').addEventListener('submit',function(e){e.preventDefault();const d=new FormData(this);const msg='Здравствуйте! Хочу оставить заявку на практики.\nИмя: '+d.get('name')+'\nКонтакт: '+d.get('contact')+'\nСообщение: '+(d.get('message')||'не указано');window.open('https://t.me/HathorAnn?text='+encodeURIComponent(msg),'_blank');});
 </script>
 </body>
